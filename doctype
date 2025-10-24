@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arena Insight — 아레나(2v2v2v2) 밸런스 요약 & 메타 인사이트 (비공식)</title>
+  <meta name="description" content="아레나(2v2v2v2) 증강체·아이템·챔피언 밸런스 변화를 한국어로 빠르게 요약하고 메타 인사이트를 제공합니다. 비공식 팬 프로젝트입니다." />
+  <link rel="canonical" href="https://example.github.io/arena-insight/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Arena Insight — 아레나 밸런스 요약" />
+  <meta property="og:description" content="아레나(2v2v2v2) 패치·핫픽스 요약과 메타 인사이트. 비공식 팬 프로젝트." />
+  <meta property="og:url" content="https://example.github.io/arena-insight/" />
+  <meta property="og:image" content="https://example.github.io/arena-insight/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root{--bg:#0b0e13;--bg2:#0d1220;--card:#12182a;--muted:#93a0b4;--text:#e9ecf1;--accent:#7aa2ff;--accent2:#9d7aff}
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Apple SD Gothic Neo,Noto Sans KR,Helvetica,Arial,sans-serif}
+    a{color:var(--accent);text-decoration:none}
+    header{position:sticky;top:0;background:rgba(11,14,19,.6);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.06);z-index:100}
+    .container{max-width:1080px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{font-weight:800}
+    .btn{padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#171d2e;color:var(--text);font-weight:600}
+    .btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));border:none}
+    .ghost{background:transparent}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:56px 0}
+    .hero h1{font-size:44px;line-height:1.15;margin:0 0 10px}
+    .muted{color:var(--muted)}
+    .tag{display:inline-block;padding:6px 10px;border:1px solid rgba(255,255,255,.12);border-radius:999px;color:var(--muted);font-size:12px}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:18px}
+    .section{padding:44px 0}
+    .grid{display:grid;gap:16px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+    .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    footer{padding:24px 0;border-top:1px solid rgba(255,255,255,.06);color:var(--muted);font-size:14px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid.cols-3{grid-template-columns:1fr}.grid.cols-2{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand" id="brand">Arena Insight</div>
+      <nav class="row" aria-label="주요 탐색">
+        <a class="btn ghost" href="#features">기능</a>
+        <a class="btn ghost" href="#meta">메타</a>
+        <a class="btn ghost" href="#patch">패치</a>
+        <a class="btn" href="#contact">문의</a>
+        <a class="btn primary" href="#subscribe">업데이트</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <span class="tag">아레나(2v2v2v2) • 한국어 요약</span>
+        <h1 id="heroTitle">아레나 밸런스 변화, 한국어로 <u>핵심만</u> 알려드립니다</h1>
+        <p id="heroDesc" class="muted">증강체/아이템/챔피언 조정과 핫픽스를 빠르게 요약해 드립니다. 광고 기반의 무료 서비스이며, 공식 게임사와 무관합니다.</p>
+        <div class="row" style="margin-top:14px">
+          <a class="btn primary" href="#subscribe">패치 알림 구독</a>
+          <a class="btn" href="#disclaimer">프로젝트 고지문</a>
+        </div>
+        <div class="grid cols-3" style="margin-top:14px">
+          <div class="card"><div class="muted">최근 패치</div><strong id="kpiPatch">14.XX</strong></div>
+          <div class="card"><div class="muted">어제 수집 매치</div><strong id="kpiMatches">—</strong></div>
+          <div class="card"><div class="muted">증강체 샘플</div><strong id="kpiAug">—</strong></div>
+        </div>
+      </div>
+      <div class="card" aria-label="데모 프리뷰">
+        <strong>데모 화면 (이미지 교체)</strong>
+        <div class="muted" style="margin-top:10px">스크린샷 1~2장 넣어주세요.</div>
+        <div style="height:220px;border:1px dashed rgba(255,255,255,.2);border-radius:12px;margin-top:10px"></div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <h2>핵심 기능</h2>
+      <div class="grid cols-3">
+        <div class="card"><h3 id="f1t">패치·핫픽스 요약</h3><p class="muted" id="f1d">공식 변경사항을 카드/표로 간단 확인.</p></div>
+        <div class="card"><h3 id="f2t">증강체·아이템 트렌드</h3><p class="muted" id="f2d">픽률·승률 기반 메타 지표.</p></div>
+        <div class="card"><h3 id="f3t">알림 구독</h3><p class="muted" id="f3d">변경 발생 시 한국어 요약 알림.</p></div>
+      </div>
+    </section>
+
+    <!-- META SAMPLE -->
+    <section id="meta" class="section">
+      <h2>메타 인사이트 (샘플)</h2>
+      <div class="grid cols-3">
+        <div class="card"><div class="row"><strong>증강체 TOP</strong><span class="btn ghost" style="padding:4px 8px">패치 <span id="metaPatch">14.XX</span></span></div><ol id="augTop" class="muted" style="margin:8px 0 0 16px"></ol></div>
+        <div class="card"><div class="row"><strong>아이템 TOP</strong><span class="btn ghost" style="padding:4px 8px">승률</span></div><ol id="itemTop" class="muted" style="margin:8px 0 0 16px"></ol></div>
+        <div class="card"><div class="row"><strong>챔피언 TOP</strong><span class="btn ghost" style="padding:4px 8px">픽률</span></div><ol id="champTop" class="muted" style="margin:8px 0 0 16px"></ol></div>
+      </div>
+      <p class="muted" style="margin-top:8px">※ 공개 전까지는 모의 데이터가 표시됩니다.</p>
+    </section>
+
+    <!-- PATCH SAMPLE -->
+    <section id="patch" class="section">
+      <h2>패치 하이라이트 (요약)</h2>
+      <div class="grid cols-2">
+        <div class="card"><strong>증강체 조정</strong><ul id="patchAug" class="muted" style="margin-top:6px"></ul></div>
+        <div class="card"><strong>아이템/챔피언</strong><ul id="patchItemChamp" class="muted" style="margin-top:6px"></ul></div>
+      </div>
+    </section>
+
+    <!-- SUBSCRIBE -->
+    <section id="subscribe" class="section">
+      <h2>업데이트 알림 구독</h2>
+      <div class="card">
+        <p class="muted">데모 폼입니다. 배포 후 Formspree/Google Forms/자체 백엔드로 연결하세요.</p>
+        <form onsubmit="event.preventDefault(); alert('데모: 배포 후 실제 폼으로 교체하세요.');">
+          <label for="email">이메일</label><br>
+          <input id="email" type="email" required placeholder="you@example.com" style="width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:#0f1422;color:#fff;margin-top:6px" />
+          <div class="row" style="margin-top:10px">
+            <button class="btn primary" type="submit">구독</button>
+            <a class="btn" href="#privacy">개인정보처리방침</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- DISCLAIMER -->
+    <section id="disclaimer" class="section">
+      <h2>프로젝트 고지문(중요)</h2>
+      <div class="card"><p class="muted">본 서비스는 비공식 팬 프로젝트로서, 게임사 또는 상표권자와 제휴/후원/승인되지 않았습니다. 모든 게임 관련 명칭과 자산의 권리는 각 소유자에게 귀속됩니다. 우리는 공식 정책(창작자 가이드, Developer API 약관)을 준수합니다.</p></div>
+    </section>
+
+    <!-- CONTACT / TERMS / PRIVACY -->
+    <section id="contact" class="section">
+      <h2>문의</h2>
+      <div class="card"><p>이메일: <a id="contactEmail" href="mailto:arena.insight.kr@gmail.com">arena.insight.kr@gmail.com</a></p><p class="muted">버그/제휴/삭제요청은 이 주소로 연락해 주세요.</p></div>
+    </section>
+    <section id="terms" class="section">
+      <h2>이용약관 (요약)</h2>
+      <div class="card"><p class="muted">이 페이지는 요약입니다. 서비스 이용 시 부정확한 정보로 인한 손해에 대한 책임을 지지 않습니다. 광고가 표시될 수 있습니다. 전문은 별도 문서로 제공하세요.</p></div>
+    </section>
+    <section id="privacy" class="section">
+      <h2>개인정보처리방침 (요약)</h2>
+      <div class="card"><p class="muted">구독/문의 시 수집되는 이메일 등의 정보는 알림 제공 및 문의 대응 목적에 한해 사용되며 제3자 제공/판매하지 않습니다. 삭제 요청은 위 연락처로 가능합니다. 전문은 별도 문서로 제공하세요.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© <span id="y"></span> Arena Insight — Unofficial fan project.</div>
+    </div>
+  </footer>
+
+  <script>
+    // 연도 표기
+    document.getElementById('y').textContent = new Date().getFullYear()
+
+    // -----------------------------
+    // 안정화 포인트 ① 모의 데이터 주입
+    // -----------------------------
+    const mock = {
+      patch: '14.20',
+      augTop: ['가상의 증강체 A','가상의 증강체 B','가상의 증강체 C','가상의 증강체 D','가상의 증강체 E'],
+      itemTop: ['가상의 아이템 1','가상의 아이템 2','가상의 아이템 3','가상의 아이템 4','가상의 아이템 5'],
+      champTop: ['챔피언 α','챔피언 β','챔피언 γ','챔피언 δ','챔피언 ε'],
+      patchAug: ['증강체 X 수치 조정(+5%)','증강체 Y 재설계','증강체 Z 하향(-3%)'],
+      patchItemChamp: ['아이템 Q 가격 +100','챔피언 R 기본 체력 -20','챔피언 S 스킬 계수 상향']
+    }
+    function renderList(el, arr){ el.innerHTML = arr.map(t=>`<li>${t}</li>`).join('') }
+    document.getElementById('kpiPatch').textContent = mock.patch
+    document.getElementById('metaPatch').textContent = mock.patch
+    renderList(document.getElementById('augTop'), mock.augTop)
+    renderList(document.getElementById('itemTop'), mock.itemTop)
+    renderList(document.getElementById('champTop'), mock.champTop)
+    renderList(document.getElementById('patchAug'), mock.patchAug)
+    renderList(document.getElementById('patchItemChamp'), mock.patchItemChamp)
+
+    // -----------------------------
+    // 안정화 포인트 ② content.json (선택)
+    // - 실패해도 무시, 800ms 타임아웃, CORS 문제시 자동 skip
+    // - 끄고 싶으면 USE_CONTENT_JSON=false 로 설정
+    // -----------------------------
+    const USE_CONTENT_JSON = true
+    if (USE_CONTENT_JSON) {
+      const controller = new AbortController()
+      const timer = setTimeout(()=>controller.abort(), 800)
+      fetch('content.json', {cache:'no-store', signal: controller.signal})
+        .then(r=>{ clearTimeout(timer); if(!r.ok) throw 0; return r.json() })
+        .then(c=>{
+          if(c.brand) document.getElementById('brand').textContent=c.brand
+          if(c.heroTitle) document.getElementById('heroTitle').innerHTML=c.heroTitle
+          if(c.heroDesc) document.getElementById('heroDesc').textContent=c.heroDesc
+          if(c.features){ const ids=[["f1t","f1d"],["f2t","f2d"],["f3t","f3d"]]; c.features.slice(0,3).forEach((f,i)=>{ if(f.t) document.getElementById(ids[i][0]).textContent=f.t; if(f.d) document.getElementById(ids[i][1]).textContent=f.d }) }
+          if(c.kpi){ if(c.kpi.patch) document.getElementById('kpiPatch').textContent=c.kpi.patch; if(c.kpi.matches) document.getElementById('kpiMatches').textContent=c.kpi.matches; if(c.kpi.aug) document.getElementById('kpiAug').textContent=c.kpi.aug }
+          if(c.meta){ if(c.meta.patch) document.getElementById('metaPatch').textContent=c.meta.patch; if(c.meta.augTop) renderList(document.getElementById('augTop'), c.meta.augTop); if(c.meta.itemTop) renderList(document.getElementById('itemTop'), c.meta.itemTop); if(c.meta.champTop) renderList(document.getElementById('champTop'), c.meta.champTop) }
+          if(c.patch){ if(c.patch.aug) renderList(document.getElementById('patchAug'), c.patch.aug); if(c.patch.itemChamp) renderList(document.getElementById('patchItemChamp'), c.patch.itemChamp) }
+          if(c.contactEmail){ const a=document.getElementById('contactEmail'); a.href='mailto:'+c.contactEmail; a.textContent=c.contactEmail }
+        })
+        .catch(()=>{/* fail-safe: 아무것도 하지 않음 */})
+    }
+  </script>
+</body>
+</html>
